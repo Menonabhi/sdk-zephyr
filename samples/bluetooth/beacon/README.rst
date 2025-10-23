@@ -23,3 +23,4 @@ This sample can be found under :zephyr_file:`samples/bluetooth/beacon` in the
 Zephyr tree.
 
 See :zephyr:code-sample-category:`bluetooth` samples for details.
+//testing: local tracking
